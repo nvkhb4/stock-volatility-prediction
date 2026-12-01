@@ -1,0 +1,600 @@
+{
+  "first_downloaded_utc": "2026-12-01T16:19:16+00:00",
+  "source_repo": "shessols/psx-market-data-platform",
+  "source_commit": "47af5f91761f02c05bb205c72a9401336722a730",
+  "python": "3.12.13",
+  "packages": {
+    "requests": "2.34.2",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "yfinance": "1.8.0"
+  },
+  "rows": 923077,
+  "yahoo_failed": [],
+  "files": {
+    "data/raw/psx/metadata.json": {
+      "bytes": 337,
+      "sha256": "19ef23555fd372b50aab999e5ac271971913f7d7f5b5ab45a9f1efd69c0ca9ad"
+    },
+    "data/raw/psx/prices/2016-11.parquet": {
+      "bytes": 112797,
+      "sha256": "b596d11aa1c9ab4cf64d655da58de8cbfdeef8035ff9809a2e8b85082300147e"
+    },
+    "data/raw/psx/prices/2016-12.parquet": {
+      "bytes": 173575,
+      "sha256": "de9c8ccd1d427952c81ea63f1b9a3ac0cd11bbedc0f90635162624976377daae"
+    },
+    "data/raw/psx/prices/2017-01.parquet": {
+      "bytes": 191881,
+      "sha256": "06f595450211ed08a0048732cb1594901e840f3c740e0398604e432e0cdbd351"
+    },
+    "data/raw/psx/prices/2017-02.parquet": {
+      "bytes": 171460,
+      "sha256": "a546a00ec259cc57b0b987c87e0bf6285562b964de1689bc80dc298212f8c172"
+    },
+    "data/raw/psx/prices/2017-03.parquet": {
+      "bytes": 174200,
+      "sha256": "ddebe778561bc54563ed552bbc7024007847beeaf72a99cb907f960880ee12d0"
+    },
+    "data/raw/psx/prices/2017-04.parquet": {
+      "bytes": 160274,
+      "sha256": "a802c8f4a9ca5542878559023f6505552ff872a469e27254304792d89c94b5df"
+    },
+    "data/raw/psx/prices/2017-05.parquet": {
+      "bytes": 185122,
+      "sha256": "951b24e84030507a83e29b13c3910b3fe9b7acaea7dd9c293af1aa792f9e8dfa"
+    },
+    "data/raw/psx/prices/2017-06.parquet": {
+      "bytes": 145254,
+      "sha256": "be225d994e779d2c67ed643b867bb23eeb713d4c8fb6697ffc042c387bdab5e2"
+    },
+    "data/raw/psx/prices/2017-07.parquet": {
+      "bytes": 158811,
+      "sha256": "739f7218bbf70bec2ecafa1aebf57100faac122e1ebee3c1ba48e66056a373b5"
+    },
+    "data/raw/psx/prices/2017-08.parquet": {
+      "bytes": 169448,
+      "sha256": "68b719d232983b68c20318cb15118aef76212e35483289fe4ded19e671bd2f5e"
+    },
+    "data/raw/psx/prices/2017-09.parquet": {
+      "bytes": 143148,
+      "sha256": "b8008d15e95b7c8d7dd17f185b63397114e1b1b2c7704edb52c685d79c0d5c6f"
+    },
+    "data/raw/psx/prices/2017-10.parquet": {
+      "bytes": 158614,
+      "sha256": "e1168091003a0cffb35472fa8666678aa71ab6fe5be6b73c4e1b5238ddb53161"
+    },
+    "data/raw/psx/prices/2017-11.parquet": {
+      "bytes": 152609,
+      "sha256": "cf1d252e66f739bc59a309e276dc4b655e2426e38a78be9f69efcb09e6caf01d"
+    },
+    "data/raw/psx/prices/2017-12.parquet": {
+      "bytes": 139502,
+      "sha256": "f491ae47f98c728a22560bd831e3b35ba1fbac06bdec50a262ae7c23498c586d"
+    },
+    "data/raw/psx/prices/2018-01.parquet": {
+      "bytes": 174667,
+      "sha256": "b79c6343410c97f8b5e9f75662d2801332e4c9bf18add2cda149c4e19081f103"
+    },
+    "data/raw/psx/prices/2018-02.parquet": {
+      "bytes": 146300,
+      "sha256": "a56d3c06f521e72ab211bcac528840fd8951aff140907a7aae3fe2e982d6fc4d"
+    },
+    "data/raw/psx/prices/2018-03.parquet": {
+      "bytes": 157697,
+      "sha256": "ae1a76cd4e30f817952f552667c62354c5c1d5c62738d2ba7cc907528bf69d0f"
+    },
+    "data/raw/psx/prices/2018-04.parquet": {
+      "bytes": 161017,
+      "sha256": "07e48fc18293372435b4f2682c98b8012833d0e07650dbb37ed0c62e9a505219"
+    },
+    "data/raw/psx/prices/2018-05.parquet": {
+      "bytes": 153426,
+      "sha256": "3714e995eaadbae881fdd4365dd4f3d2701ba16665748ac93257fdf597fbcbfc"
+    },
+    "data/raw/psx/prices/2018-06.parquet": {
+      "bytes": 130306,
+      "sha256": "520a60a4c957e344bd20d4b25f8bb65e2d693e8bea0611a21fc78fd5b48341b5"
+    },
+    "data/raw/psx/prices/2018-07.parquet": {
+      "bytes": 146973,
+      "sha256": "25309de07dfdb30e51556ae125c3412872e1cdc74270d7cd41685a4718d86353"
+    },
+    "data/raw/psx/prices/2018-08.parquet": {
+      "bytes": 141391,
+      "sha256": "86de36f58b1d74d424f0d4365504681b185be3b292c86f9e95cbaf6661faef0b"
+    },
+    "data/raw/psx/prices/2018-09.parquet": {
+      "bytes": 126661,
+      "sha256": "cfb9885ec3c523117c8df7df6353f08b65e0bf45c64f99db61506fb278186c21"
+    },
+    "data/raw/psx/prices/2018-10.parquet": {
+      "bytes": 164084,
+      "sha256": "a1f2227c473d3885844d3a5ac63fcb94caefb5e2d37612fca2dacca95687621a"
+    },
+    "data/raw/psx/prices/2018-11.parquet": {
+      "bytes": 149084,
+      "sha256": "c840c0288cefa9aef75a6363daabb78445ceca573a3b927e6a560ed75024df41"
+    },
+    "data/raw/psx/prices/2018-12.parquet": {
+      "bytes": 136242,
+      "sha256": "91783e6bf370c1ab75f0ae2a9d2452afd3c69dca20600d487b7295168ae26698"
+    },
+    "data/raw/psx/prices/2019-01.parquet": {
+      "bytes": 149241,
+      "sha256": "1e89b851429ef8e0b93685022b33424889248e183de340e2fcb2ca0ecb95bb04"
+    },
+    "data/raw/psx/prices/2019-02.parquet": {
+      "bytes": 130438,
+      "sha256": "24fe13e46c9d0c8a4e6308757c34e41556b4bc35d98f1d7ec6dae2f38e301d3d"
+    },
+    "data/raw/psx/prices/2019-03.parquet": {
+      "bytes": 134222,
+      "sha256": "ff6245b180b4b0694fe0110ba221cb6848e1f072ca102c9e8695bcbdd4cae1e4"
+    },
+    "data/raw/psx/prices/2019-04.parquet": {
+      "bytes": 139752,
+      "sha256": "43091b536006e045f089d340186ff8757fd5014ac9d9bc4ca8f174722432f59c"
+    },
+    "data/raw/psx/prices/2019-05.parquet": {
+      "bytes": 130253,
+      "sha256": "cad43364df9f81e9ad2ccf9718c96c842bdd1b00974f80ee5d4b7b0993bfd388"
+    },
+    "data/raw/psx/prices/2019-06.parquet": {
+      "bytes": 103414,
+      "sha256": "ee33e6329eafe0a0194af2bc4bb6b77421d88b4eac0e9640a7128304ec0de1a8"
+    },
+    "data/raw/psx/prices/2019-07.parquet": {
+      "bytes": 124440,
+      "sha256": "34ecc18808ac57d9de2a3751a1b64aaf80e5c5d30bc1738539e5061111432070"
+    },
+    "data/raw/psx/prices/2019-08.parquet": {
+      "bytes": 109178,
+      "sha256": "282ed788414232503d119160d774f171c75e9fe8590425ea3d2c9cc849185d42"
+    },
+    "data/raw/psx/prices/2019-09.parquet": {
+      "bytes": 114819,
+      "sha256": "66f47ee4baafd10c5555ca6adff9f7d2dcaba695b181c50465dea878d7aa2db4"
+    },
+    "data/raw/psx/prices/2019-10.parquet": {
+      "bytes": 149896,
+      "sha256": "37097e7acd9948aefd2f20a1ae8a6d4e4e68a6448a458bae3dd3c78d355adc90"
+    },
+    "data/raw/psx/prices/2019-11.parquet": {
+      "bytes": 155317,
+      "sha256": "57572de76a924e1ea08a9b9a21b452137ed0d9399685da251d2b168d3ad2bc46"
+    },
+    "data/raw/psx/prices/2019-12.parquet": {
+      "bytes": 156090,
+      "sha256": "e2be76ded7f65c7892e804547558be1a6bfb8f27308327ba5dc3bd4bfb2ad717"
+    },
+    "data/raw/psx/prices/2020-01.parquet": {
+      "bytes": 160054,
+      "sha256": "ac0193974e9c0dc5e40f168120e323672055c3701ad5b0fdc79d7ca0f808e193"
+    },
+    "data/raw/psx/prices/2020-02.parquet": {
+      "bytes": 129249,
+      "sha256": "d980ffa43fa488bbd50aefa3091f98df68cb2eeeeceb6ad4ee00322a97e931fa"
+    },
+    "data/raw/psx/prices/2020-03.parquet": {
+      "bytes": 139865,
+      "sha256": "4424d04a63a83c4d5345e0657fcf3bad456a374fc1b6313de22ef0b380024fed"
+    },
+    "data/raw/psx/prices/2020-04.parquet": {
+      "bytes": 142308,
+      "sha256": "e4ef3e7707964a925fa29e15ce96be78612c1ce36928751387ca33849a35a6dd"
+    },
+    "data/raw/psx/prices/2020-05.parquet": {
+      "bytes": 111952,
+      "sha256": "04a06224df16865cc6ea0a2d19f2b30d54cf257317dfcb400dddd3bfcf6be2dc"
+    },
+    "data/raw/psx/prices/2020-06.parquet": {
+      "bytes": 149374,
+      "sha256": "c6d68aef517c564aadcd55866153fbb78ef28134f53490131ee00e7386ec965f"
+    },
+    "data/raw/psx/prices/2020-07.parquet": {
+      "bytes": 163271,
+      "sha256": "061171d196354b8a3df5a5c3001b8fcf615f990e04965a1c8512173760bb6ccd"
+    },
+    "data/raw/psx/prices/2020-08.parquet": {
+      "bytes": 154149,
+      "sha256": "2d5b4a67f6feeace3f70b895eb13ef27be94075034b7f4e4ab12ca69686313b5"
+    },
+    "data/raw/psx/prices/2020-09.parquet": {
+      "bytes": 171898,
+      "sha256": "a40d9ba0c97fbab6e8e0f72644af35fa4389a10527f700933273e7e9ae51d6c4"
+    },
+    "data/raw/psx/prices/2020-10.parquet": {
+      "bytes": 156791,
+      "sha256": "32513b4779560b473fee7570e60e29f4b78ade413988dd04b7a0fec54e1e0c73"
+    },
+    "data/raw/psx/prices/2020-11.parquet": {
+      "bytes": 151617,
+      "sha256": "fda13cc3a49844dc23d66717ecb2f38173fcc0fa94b0837df94c0b503928d9d0"
+    },
+    "data/raw/psx/prices/2020-12.parquet": {
+      "bytes": 171567,
+      "sha256": "c1ab0864c3765902f4fa789a35de7ff6809dcc2da9012127c1f22e07e325d2fc"
+    },
+    "data/raw/psx/prices/2021-01.parquet": {
+      "bytes": 171952,
+      "sha256": "19c070f5c83627adaad730a9529d389bfccbf955c1e1902d6fe82e8ec96579b0"
+    },
+    "data/raw/psx/prices/2021-02.parquet": {
+      "bytes": 153282,
+      "sha256": "c303b802db37d367785aab4befa87efb9b1b7e26f5c521fa3e2a4e0354c1d474"
+    },
+    "data/raw/psx/prices/2021-03.parquet": {
+      "bytes": 166412,
+      "sha256": "ae9011aa792922212d71f3c71fca8495ec03942e3e4e2120e56d48e45b9b8c59"
+    },
+    "data/raw/psx/prices/2021-04.parquet": {
+      "bytes": 158889,
+      "sha256": "c6b72b4be12df9827582766f5b5f88ae6b75bb1edc08e3843193b18f284c3e06"
+    },
+    "data/raw/psx/prices/2021-05.parquet": {
+      "bytes": 125802,
+      "sha256": "4d6e333c1b432197e811115f236c7dea2cf0f7f5ff101e77c1bb21d86aad2450"
+    },
+    "data/raw/psx/prices/2021-06.parquet": {
+      "bytes": 183101,
+      "sha256": "313a3519037db00279ea0dde0d4b77cefe25b504db4beaa298f5ee123377261d"
+    },
+    "data/raw/psx/prices/2021-07.parquet": {
+      "bytes": 161649,
+      "sha256": "66265c99e23a32aa6e7925c35d6fe0c245efc10603a2621fc9ad784f56df9488"
+    },
+    "data/raw/psx/prices/2021-08.parquet": {
+      "bytes": 164046,
+      "sha256": "62183536aa5b53d07cf91c13d0b5c42f01de2126590ea332cf08af9e5abac030"
+    },
+    "data/raw/psx/prices/2021-09.parquet": {
+      "bytes": 177232,
+      "sha256": "b7b2ee6461ce3bce672b3744f9f51bfd2d2c028a141a503e1625e1271c2fb062"
+    },
+    "data/raw/psx/prices/2021-10.parquet": {
+      "bytes": 154297,
+      "sha256": "c2ab9fadcf236e6f010e84d91054b4bb1f6973859490ee0ceab7e9a92f2f3b40"
+    },
+    "data/raw/psx/prices/2021-11.parquet": {
+      "bytes": 164751,
+      "sha256": "74f4d6660bacdfe725d833f29a5c973f12ce8e6ed9d7f27282a1fd81e3f33856"
+    },
+    "data/raw/psx/prices/2021-12.parquet": {
+      "bytes": 165134,
+      "sha256": "c75f94841dbdbd06cd0d27735b9a121d127df1a606cf7bbde1abec63e5be2a39"
+    },
+    "data/raw/psx/prices/2022-01.parquet": {
+      "bytes": 156518,
+      "sha256": "3d99e34b5b68901c5cc9363c8b407e9e9823e658bfc10f4575cd17b26a0652db"
+    },
+    "data/raw/psx/prices/2022-02.parquet": {
+      "bytes": 152595,
+      "sha256": "1f7abd779a367b235e59e0ba42f181b832639cb8190d0f0e2ef583c6db69f9f7"
+    },
+    "data/raw/psx/prices/2022-03.parquet": {
+      "bytes": 156759,
+      "sha256": "6eba8d908321b33ec4fcf9740fa315782c1801c5b0e14441bf4be854f0d7c167"
+    },
+    "data/raw/psx/prices/2022-04.parquet": {
+      "bytes": 143084,
+      "sha256": "6e47f660595d071d20708e4f37c846fdc7e4dcf061fa5d167843b6d5e7177820"
+    },
+    "data/raw/psx/prices/2022-05.parquet": {
+      "bytes": 131984,
+      "sha256": "8b4c9d1648ea3ea7dc7040e5c1572f8a3c786dc02b6c27227eb2172df4296f84"
+    },
+    "data/raw/psx/prices/2022-06.parquet": {
+      "bytes": 153964,
+      "sha256": "46cf61f3bb7ae5b9e4f43aaceb23d8ee354a7be76796a7dd3da0d6ad984edce2"
+    },
+    "data/raw/psx/prices/2022-07.parquet": {
+      "bytes": 126691,
+      "sha256": "6ec643ff5e3e9465385212e8b9b1bb659b5a7097abb4f0dd6dfbf94be7afce6a"
+    },
+    "data/raw/psx/prices/2022-08.parquet": {
+      "bytes": 152128,
+      "sha256": "6e38328b8af015407cefe417d1fd695c88128b943843878a1ff24a9a33ede941"
+    },
+    "data/raw/psx/prices/2022-09.parquet": {
+      "bytes": 151743,
+      "sha256": "0e9c0f45ca827e514ef51e11f26442318fb715c883a7d8c2e75d5e6896c620ba"
+    },
+    "data/raw/psx/prices/2022-10.parquet": {
+      "bytes": 151246,
+      "sha256": "bd32f47fcd2d74fe7950362e367191486c6d98a17dd4eb4adbcaeecbed5c83c3"
+    },
+    "data/raw/psx/prices/2022-11.parquet": {
+      "bytes": 152255,
+      "sha256": "7746fd68bfc4d070d2a88c7bedb445b507223b17c54ae530ec121d307537ba4c"
+    },
+    "data/raw/psx/prices/2022-12.parquet": {
+      "bytes": 150931,
+      "sha256": "620ecad7bd3d0dd3e3537a0f8a4832ef0dc53833e28171c78c6867e2ae66d42a"
+    },
+    "data/raw/psx/prices/2023-01.parquet": {
+      "bytes": 146914,
+      "sha256": "e8aee16529bbd28dc4df021934d3086f431ae91e9c85d6646bf582cac13043af"
+    },
+    "data/raw/psx/prices/2023-02.parquet": {
+      "bytes": 136908,
+      "sha256": "22dcda547d693f3b8aae31086363a81f981fc982ba1e35dbbc94d85530c2e882"
+    },
+    "data/raw/psx/prices/2023-03.parquet": {
+      "bytes": 145981,
+      "sha256": "06a7c74ab6237a77fe98715e60ceb0206b04302942c5070806ec30ce148fc428"
+    },
+    "data/raw/psx/prices/2023-04.parquet": {
+      "bytes": 111221,
+      "sha256": "8c1d648a1cd6a24e028d04794d72be0c0c9844c9d5ecc231ebc218bb3e0cafaf"
+    },
+    "data/raw/psx/prices/2023-05.parquet": {
+      "bytes": 148366,
+      "sha256": "76770c9aa00d42c324f10671bda744f170c0e9977dfbc51149aa17b9d4b1b60b"
+    },
+    "data/raw/psx/prices/2023-06.parquet": {
+      "bytes": 130319,
+      "sha256": "8fc19d1e8d603f1592bdfac4a4efc136ec3785b9c8c0b3581ee5a40e3232ec74"
+    },
+    "data/raw/psx/prices/2023-07.parquet": {
+      "bytes": 145653,
+      "sha256": "fcc16138e86af9d58486026676f59f89dcd638f5567bf25e612aebd1abdc6431"
+    },
+    "data/raw/psx/prices/2023-08.parquet": {
+      "bytes": 153905,
+      "sha256": "5631a5e59a01900e88775002531d6a34c4d8ad38ddb14eb7c741b925d492d876"
+    },
+    "data/raw/psx/prices/2023-09.parquet": {
+      "bytes": 132651,
+      "sha256": "e2961831d34120b77c81e57a76240961453a2bafcdf40fa1a3636f7bd48cb68a"
+    },
+    "data/raw/psx/prices/2023-10.parquet": {
+      "bytes": 161253,
+      "sha256": "a64dd61b55048a13780eef0de54defa825d6b860460bedaaacc685b9be5cf9e6"
+    },
+    "data/raw/psx/prices/2023-11.parquet": {
+      "bytes": 167809,
+      "sha256": "7107811f3b4e83a36bd775c4de04722af08fbcf8099ff2744d6fac309483ff37"
+    },
+    "data/raw/psx/prices/2023-12.parquet": {
+      "bytes": 165434,
+      "sha256": "28eebcae6d6b6752053ce0429f64a0671a55374901badd1fe9ff4965aa3553a4"
+    },
+    "data/raw/psx/prices/2024-01.parquet": {
+      "bytes": 173512,
+      "sha256": "99d2c804972a0ec8f2c2844ee929e4d1915a198fe39fcfa349c4eedf477bf30e"
+    },
+    "data/raw/psx/prices/2024-02.parquet": {
+      "bytes": 140643,
+      "sha256": "961e7b96c99c7b6fb4f1ea6ac841a3c2554c42195c85f222b46e2d0cbc32fd96"
+    },
+    "data/raw/psx/prices/2024-03.parquet": {
+      "bytes": 153042,
+      "sha256": "9122356478be164b64f86e794370ff7c4fb53f448f0e57547816e8b6607ceebb"
+    },
+    "data/raw/psx/prices/2024-04.parquet": {
+      "bytes": 144555,
+      "sha256": "f2fe6007e56d6c0f1978fc1f942971c5d97b234c280fcb4ea2b8374ac7dd6bdb"
+    },
+    "data/raw/psx/prices/2024-05.parquet": {
+      "bytes": 182250,
+      "sha256": "cee0a636719f62c0baddd42ef607253037980ff3a57fe9b02fb60a83978efb76"
+    },
+    "data/raw/psx/prices/2024-06.parquet": {
+      "bytes": 164058,
+      "sha256": "98430c79a06f3243594c0d3cfb13ef92ee9d84d884c91c85e05585030e5f86a5"
+    },
+    "data/raw/psx/prices/2024-07.parquet": {
+      "bytes": 203076,
+      "sha256": "55873d06a60853f2c6916624da4ea6eab7c06d18e9569af4b6d64109afbba60d"
+    },
+    "data/raw/psx/prices/2024-08.parquet": {
+      "bytes": 204886,
+      "sha256": "8da2c0a7c3285f8100f4113215b68909bfb7c48ed003fe7baf32298373509b91"
+    },
+    "data/raw/psx/prices/2024-09.parquet": {
+      "bytes": 195530,
+      "sha256": "eb8fe94c900857ddd4b6379d38b2fab88b1f1abd8ad89d1b51451a96f6b03973"
+    },
+    "data/raw/psx/prices/2024-10.parquet": {
+      "bytes": 220446,
+      "sha256": "3b36bc779dc7fc72b7c2804f5aea233be8b94796a000e189ef5e953ad3bcc732"
+    },
+    "data/raw/psx/prices/2024-11.parquet": {
+      "bytes": 212007,
+      "sha256": "fa82fbe7b0137ab1efb5b2fd59500b535ed794b05c32efb12737ee739bff524b"
+    },
+    "data/raw/psx/prices/2024-12.parquet": {
+      "bytes": 223999,
+      "sha256": "5f5c90b374d71e40229de540eb591996bbd1e71f1808e3224df1c1da076f069e"
+    },
+    "data/raw/psx/prices/2025-01.parquet": {
+      "bytes": 230823,
+      "sha256": "d03f892ee178afa123fa67f0deb807f6a7a21d39152bf82fce4ad964eefdb743"
+    },
+    "data/raw/psx/prices/2025-02.parquet": {
+      "bytes": 191708,
+      "sha256": "fef58c64c0950af90537ce218331c4132624827cf4e766c6a9baa27561ac0946"
+    },
+    "data/raw/psx/prices/2025-03.parquet": {
+      "bytes": 187413,
+      "sha256": "0eae88c430170a39dafe5f062b526f30dc666aab1cdfce32d97f1d4e32661379"
+    },
+    "data/raw/psx/prices/2025-04.parquet": {
+      "bytes": 203968,
+      "sha256": "ea0fe8362b3ae8d1cee38ee3f2c35a544b22259090a53f1badd692483f965fd0"
+    },
+    "data/raw/psx/prices/2025-05.parquet": {
+      "bytes": 211232,
+      "sha256": "d7a0b9dcfcda97c85bf783548a863c9c22ffccc9d3379bccd30949ef739ae5a1"
+    },
+    "data/raw/psx/prices/2025-06.parquet": {
+      "bytes": 211429,
+      "sha256": "866a0e7dcac86aa9436f912f51e3a576921e1b00273a8f777fde3b59c3752060"
+    },
+    "data/raw/psx/prices/2025-07.parquet": {
+      "bytes": 258344,
+      "sha256": "fbf8d19f7cfb68a492156e55dbf10b7b359b41627d52aadcbef8ff7b9a17bd3d"
+    },
+    "data/raw/psx/prices/2025-08.parquet": {
+      "bytes": 229726,
+      "sha256": "3edbc4def58a233c5aa5d316c48c5fc464090a3bbe02b1f6705d1ad5909a02d2"
+    },
+    "data/raw/psx/prices/2025-09.parquet": {
+      "bytes": 252178,
+      "sha256": "f68fa9fcf4c608b3d8ce273646a9e59c83d10f6736362d2082b97ae8148f2b30"
+    },
+    "data/raw/psx/prices/2025-10.parquet": {
+      "bytes": 258531,
+      "sha256": "baab5dd697b38b404b4c7ad1bd9a01ce75d6123515bf1425c194ab626381a954"
+    },
+    "data/raw/psx/prices/2025-11.parquet": {
+      "bytes": 223490,
+      "sha256": "0a1cbc7e136c975562e975c16481b9ae57e0cf6d71042e1139a621b160398402"
+    },
+    "data/raw/psx/prices/2025-12.parquet": {
+      "bytes": 247577,
+      "sha256": "8a7eaa69dc1406f5a899686e85c94b7554b467bcfe8d01bf41221b28b56bf7ac"
+    },
+    "data/raw/psx/prices/2026-01.parquet": {
+      "bytes": 251348,
+      "sha256": "42c56c45240c846577568e5483ffb7adce9e82e5679f8139129395fba786e5e0"
+    },
+    "data/raw/psx/prices/2026-02.parquet": {
+      "bytes": 214731,
+      "sha256": "15d95b3f88aba8df45b6865c5403b4d906c3980224e5b94b84da922b16478cf2"
+    },
+    "data/raw/psx/prices/2026-03.parquet": {
+      "bytes": 215543,
+      "sha256": "96525a3a973256804e949e71b75d30e06d3e5352379ad225c3e55c27fbdc27d6"
+    },
+    "data/raw/psx/prices/2026-04.parquet": {
+      "bytes": 247085,
+      "sha256": "86684701fbb455363b7af190606554b655c734459a7f4a4ae67ef622f95f9a36"
+    },
+    "data/raw/psx/prices/2026-05.parquet": {
+      "bytes": 199280,
+      "sha256": "53cfe60c933281fca4d03c1f3aaba4aac622480757167b122b43f582435180a2"
+    },
+    "data/raw/psx/prices/2026-06.parquet": {
+      "bytes": 236753,
+      "sha256": "b0bff328e961d11665722373bb17967372aa3f129be2a6e2339c1a33a39f0ad3"
+    },
+    "data/raw/psx/prices/2026-07.parquet": {
+      "bytes": 267940,
+      "sha256": "203259070ecb882895e4b9ff323193223007b50b7721ce69262ae435b26cdff0"
+    },
+    "data/raw/psx/prices/2026-08.parquet": {
+      "bytes": 229094,
+      "sha256": "db43e7f5f11716d4a1b53d0412e40173874f4bf6606cf27ce8a4bdc72ce8d04b"
+    },
+    "data/raw/psx/prices/2026-09.parquet": {
+      "bytes": 254809,
+      "sha256": "031c07c6e3d1b0bcbe10a8e7b9388a8108f1a93087df6330ef0aaceca864da41"
+    },
+    "data/raw/psx/prices/2026-10.parquet": {
+      "bytes": 253905,
+      "sha256": "330100095ebfff171bcd04aefc209c17869d40994d309ea77317285fd8af70ad"
+    },
+    "data/raw/psx/prices/2026-11.parquet": {
+      "bytes": 241426,
+      "sha256": "4c183c8becab3e8e5f066b3f020a61d580b828f2c11b0a46b18fafec6cff9afb"
+    },
+    "data/raw/psx/stocks.csv": {
+      "bytes": 39031,
+      "sha256": "ddb96a0d2dfe5ccac51befb4999eacfec88496861039b8f56bc3c5486bd3f90c"
+    },
+    "data/raw/yahoo/macro_brent.csv": {
+      "bytes": 289550,
+      "sha256": "5d53f52fe81f9da94f5aa94443805c35d87cd97f87812c429920d53944b140f8"
+    },
+    "data/raw/yahoo/macro_usdpkr.csv": {
+      "bytes": 277943,
+      "sha256": "8bab44b5d9aae1b5856414bc56d4c122d5f499877b7f6f1b893171f116d3a11f"
+    },
+    "data/raw/yahoo/split_events.csv": {
+      "bytes": 588,
+      "sha256": "67b4011f5db440c5d676123bc063240eb139bd2a3db49be01acad0e81db969fe"
+    },
+    "data/raw/yahoo/stock_BAHL.csv": {
+      "bytes": 274672,
+      "sha256": "54e08d9c6947b333f06d89c95c7ae44f3b1ab520365cee7d74b2ac991bdd2e3a"
+    },
+    "data/raw/yahoo/stock_DGKC.csv": {
+      "bytes": 292048,
+      "sha256": "63d741eb7f20b1512a5a59118f90b4e0837bb3fc884e65c6d1651421b865cf30"
+    },
+    "data/raw/yahoo/stock_EFERT.csv": {
+      "bytes": 288577,
+      "sha256": "6efb49736c34e377c0ee06ecbd0eb9c031a29481c1690f5924f352b9130f9c8f"
+    },
+    "data/raw/yahoo/stock_FFC.csv": {
+      "bytes": 281076,
+      "sha256": "a0301140119d56da6e2d420ed9e9a9bb6baff709add912256f5d0bd9c77c0cfb"
+    },
+    "data/raw/yahoo/stock_HBL.csv": {
+      "bytes": 285910,
+      "sha256": "35fb36304291e724c15efa412e15ca8c8ecca5e2970cdd1e3d6d2f7cd03ff843"
+    },
+    "data/raw/yahoo/stock_HUBC.csv": {
+      "bytes": 297243,
+      "sha256": "a0c6a3cb5a18c108f5d29f3a4efee6559b9625dee026ec9251d1ecfc9c7de533"
+    },
+    "data/raw/yahoo/stock_LUCK.csv": {
+      "bytes": 264397,
+      "sha256": "781119e658b710a252626e49c7cbfc2bdec0ceeaaf5dc03c32316fd6f6f067d7"
+    },
+    "data/raw/yahoo/stock_MARI.csv": {
+      "bytes": 276274,
+      "sha256": "f610e0d8f7eea0a3e4c57c85751f14e04de5034816b7132f42b9cc881d00c692"
+    },
+    "data/raw/yahoo/stock_MCB.csv": {
+      "bytes": 281890,
+      "sha256": "cf6cd978415b860ccdf171bd684db8186c8834cdd1f52ca86a1aab93f6d80abc"
+    },
+    "data/raw/yahoo/stock_MEBL.csv": {
+      "bytes": 302015,
+      "sha256": "05ab40965a16b45911f4fd00355a3ee3d1981acf4f671de31a3c731f7ae81100"
+    },
+    "data/raw/yahoo/stock_MLCF.csv": {
+      "bytes": 308829,
+      "sha256": "9177916407bbade9f6f903494f5b706c3e2276e2e708ac4214dd82994bba1118"
+    },
+    "data/raw/yahoo/stock_NML.csv": {
+      "bytes": 282994,
+      "sha256": "02001f4d12b78d232775628f7a1270fc33de56a0b41c330c4ff80fd0ad0c8105"
+    },
+    "data/raw/yahoo/stock_OGDC.csv": {
+      "bytes": 289090,
+      "sha256": "45a5caebedecf418df1cb0a6f33cde31058c01419cb22041a81b792903492bd1"
+    },
+    "data/raw/yahoo/stock_POL.csv": {
+      "bytes": 271481,
+      "sha256": "864575b07965996811d513a92ac0a505eed6c9efa26206522275dc296f7053fc"
+    },
+    "data/raw/yahoo/stock_PPL.csv": {
+      "bytes": 299682,
+      "sha256": "7698f30f2c5ec3cd890acf5a449b33d91516d9a6ff9b4dc5f3260cf843024d4c"
+    },
+    "data/raw/yahoo/stock_PSO.csv": {
+      "bytes": 293721,
+      "sha256": "09f019d218a6f618c6957524efcbc2f69ed95af9536157ebb93dcf9d373f8265"
+    },
+    "data/raw/yahoo/stock_SEARL.csv": {
+      "bytes": 314164,
+      "sha256": "04a42b8a04a018241d3d46cb6d0ddabfe054c47c8691775de4ffcda2565c86d6"
+    },
+    "data/raw/yahoo/stock_SYS.csv": {
+      "bytes": 291149,
+      "sha256": "7b5cb1ddcd6868c5115d244548d8f1da5f7312a53c10e23d30cc542ecf856c8b"
+    },
+    "data/raw/yahoo/stock_TRG.csv": {
+      "bytes": 301872,
+      "sha256": "2a816a0941df80fea956c8cc731014ec5f7007439aa941b3373b0357b529c299"
+    },
+    "data/raw/yahoo/stock_UBL.csv": {
+      "bytes": 281721,
+      "sha256": "39d7622f9a42ff94e6309b6bf628ab0a1847a3f2ec9097c02a085816f88eab53"
+    }
+  }
+}
