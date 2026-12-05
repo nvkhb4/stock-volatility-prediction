@@ -1,0 +1,26 @@
+{
+  "features": [
+    "rv_5",
+    "rv_21",
+    "rv_63",
+    "rv_ratio",
+    "parkinson_21",
+    "semidev_21",
+    "ret_5",
+    "ret_21",
+    "ret_63",
+    "maxabs_21",
+    "dist_126_high",
+    "close_vs_50",
+    "logmed_tv_21",
+    "vol_5_63",
+    "mkt_rv_21",
+    "mkt_ret_21",
+    "share_above_50",
+    "usdpkr_chg_21",
+    "brent_rv_21"
+  ],
+  "dropped": [
+    "amihud_21"
+  ]
+}
