@@ -1,18 +1,18 @@
 {
-  "created_utc": "2026-12-05T11:40:18.651165+00:00",
+  "created_utc": "2026-12-07T11:55:24.259002+00:00",
   "source_commit": "47af5f91761f02c05bb205c72a9401336722a730",
-  "threshold_train_p67": 0.02817437096484097,
-  "n_modelling_rows": 44866,
+  "threshold_train_p67": 0.02806699286773913,
+  "n_modelling_rows": 44936,
   "rows_by_split": {
-    "train": 26730,
-    "test": 11254,
-    "val": 6882
+    "train": 26764,
+    "test": 11282,
+    "val": 6890
   },
   "class_rate": {
-    "train": 0.3300037411148522,
-    "val": 0.2872711421098518,
-    "test": 0.40279011906877554
+    "train": 0.32999551636526675,
+    "val": 0.2876632801161103,
+    "test": 0.40533593334515156
   },
-  "n_actions_adjusted": 2071,
-  "n_spikes_blanked": 1985
+  "n_actions_adjusted": 441,
+  "n_spikes_blanked": 84
 }
