@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-12-11T09:26:25+00:00",
+  "model": "xgboost",
+  "model_file": "xgboost.json",
+  "model_params": {
+    "n_estimators": 500,
+    "max_depth": 2,
+    "learning_rate": 0.01,
+    "subsample": 0.8,
+    "colsample_bytree": 0.5,
+    "min_child_weight": 3,
+    "reg_alpha": 0.1,
+    "reg_lambda": 0.5
+  },
+  "output_scale": "probability of high volatility (predict_proba, class 1)",
+  "cutoff": 0.2744298177957535,
+  "cutoff_rule": "maximises F1 on the validation split; frozen",
+  "label_threshold": 0.02806699286773913,
+  "label_rule": "high volatility = forward 21-day realised volatility above the training 67th percentile",
+  "data": {
+    "source_commit": "47af5f91761f02c05bb205c72a9401336722a730",
+    "prices_as_of": "2026-11-30",
+    "modelling_features_sha256": "839e23450eebeebbf62c8ff76094fef344017e818fc854255829a917f8dcfc95",
+    "rows": 44476,
+    "train_rows": 26430,
+    "test_rows": 11193
+  },
+  "shap": {
+    "explainer": "TreeExplainer",
+    "feature_perturbation": "interventional",
+    "model_output": "probability",
+    "background_rows": 200,
+    "background_seed": 42
+  },
+  "lime": {
+    "mode": "classification",
+    "discretize_continuous": true,
+    "num_samples": 5000,
+    "num_features": 19,
+    "default_seed": 0
+  },
+  "test_metrics": {
+    "roc_auc": 0.7471656813707621,
+    "pr_auc": 0.6906732807236182,
+    "brier": 0.19924455609118413,
+    "base_rate": 0.40373447690520864
+  },
+  "git_commit": "1d0d776cd5e0891490b4c9a826d7a27831d2438a",
+  "versions": {
+    "python": "3.13.12",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "dill": "0.4.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.1",
+    "numpy": "2.4.2"
+  }
+}

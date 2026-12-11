@@ -1,0 +1,22 @@
+# Runtime dependencies for the Streamlit app and for `python src/build_artifacts.py`.
+# Versions are the ones the artifacts in artifacts/ were built and verified with
+# (see artifacts/metadata.json). Pinned on purpose: lime_explainer.dill is a pickle
+# and only loads reliably with the same lime/dill/numpy it was saved with.
+#
+# Python: built on 3.13.12 locally. The deployed app should run the same Python
+# minor version the artifacts were rebuilt with (see README).
+
+streamlit==1.68.0
+
+xgboost==3.4.1
+scikit-learn==1.9.1
+shap==0.54.1
+lime==0.2.0.1
+dill==0.4.1
+
+pandas==3.0.1
+numpy==2.4.2
+pyarrow==26.0.1
+matplotlib==3.10.8
+
+# Tests (pip install pytest==9.0.3 to run them)
