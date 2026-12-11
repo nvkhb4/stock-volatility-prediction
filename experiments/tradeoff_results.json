@@ -1,0 +1,157 @@
+{
+  "test_rows": 11193,
+  "test_base_rate": 0.40373447690520864,
+  "bootstrap": {
+    "resamples": 1000,
+    "block_dates": 5,
+    "seed": 42
+  },
+  "point_estimates": {
+    "xgboost": {
+      "pr_auc": 0.6906733260981157,
+      "roc_auc": 0.7471657311058301
+    },
+    "random_forest": {
+      "pr_auc": 0.6943896136349725,
+      "roc_auc": 0.7440972431984476
+    },
+    "logistic_regression": {
+      "pr_auc": 0.6717896199597941,
+      "roc_auc": 0.7441802841835254
+    },
+    "har_rv": {
+      "pr_auc": 0.6460573509785363,
+      "roc_auc": 0.71785239600016
+    },
+    "naive": {
+      "pr_auc": 0.6510113389854137,
+      "roc_auc": 0.7186866851862377
+    }
+  },
+  "xgboost_gain_paired": {
+    "random_forest": {
+      "pr_auc": {
+        "mean_gain": -0.0032018095077765043,
+        "ci_lo": -0.01733305015098289,
+        "ci_hi": 0.010252581467346396,
+        "share_resamples_xgboost_better": 0.337
+      },
+      "roc_auc": {
+        "mean_gain": 0.0030499877001166995,
+        "ci_lo": -0.0039973513461801,
+        "ci_hi": 0.010104694174908144,
+        "share_resamples_xgboost_better": 0.813
+      }
+    },
+    "logistic_regression": {
+      "pr_auc": {
+        "mean_gain": 0.01709893319884572,
+        "ci_lo": -0.002270872891596398,
+        "ci_hi": 0.03292126812243339,
+        "share_resamples_xgboost_better": 0.957
+      },
+      "roc_auc": {
+        "mean_gain": 0.0027902010434729253,
+        "ci_lo": -0.008149260158609969,
+        "ci_hi": 0.01438077545933002,
+        "share_resamples_xgboost_better": 0.671
+      }
+    },
+    "har_rv": {
+      "pr_auc": {
+        "mean_gain": 0.0420151437746251,
+        "ci_lo": 0.008303387364450859,
+        "ci_hi": 0.07183969106701052,
+        "share_resamples_xgboost_better": 0.991
+      },
+      "roc_auc": {
+        "mean_gain": 0.028816923005026036,
+        "ci_lo": 0.011878811055607615,
+        "ci_hi": 0.04600552787149893,
+        "share_resamples_xgboost_better": 1.0
+      }
+    },
+    "naive": {
+      "pr_auc": {
+        "mean_gain": 0.03819741052938344,
+        "ci_lo": 0.012839634984888116,
+        "ci_hi": 0.06299946544038613,
+        "share_resamples_xgboost_better": 1.0
+      },
+      "roc_auc": {
+        "mean_gain": 0.02880169636204311,
+        "ci_lo": 0.013946526720064082,
+        "ci_hi": 0.043883518925468504,
+        "share_resamples_xgboost_better": 1.0
+      }
+    }
+  },
+  "within_stock": {
+    "n_stocks": 123,
+    "n_rows": 10509,
+    "models": {
+      "xgboost": {
+        "overall_auc": 0.7471657311058301,
+        "within_stock_mean": 0.6619989773814241,
+        "within_stock_median": 0.6802721088435374,
+        "within_stock_row_weighted": 0.6612931371475037
+      },
+      "random_forest": {
+        "overall_auc": 0.7440972431984476,
+        "within_stock_mean": 0.6613420213535471,
+        "within_stock_median": 0.672,
+        "within_stock_row_weighted": 0.6605022399614264
+      },
+      "logistic_regression": {
+        "overall_auc": 0.7441802841835254,
+        "within_stock_mean": 0.65560776989606,
+        "within_stock_median": 0.6618181818181817,
+        "within_stock_row_weighted": 0.6573251749062056
+      },
+      "har_rv": {
+        "overall_auc": 0.71785239600016,
+        "within_stock_mean": 0.620923661816751,
+        "within_stock_median": 0.6297385620915034,
+        "within_stock_row_weighted": 0.6219902936806454
+      },
+      "naive": {
+        "overall_auc": 0.7186866851862377,
+        "within_stock_mean": 0.6468453448124867,
+        "within_stock_median": 0.6573099415204678,
+        "within_stock_row_weighted": 0.6511598671884811
+      },
+      "stock_identity_only": {
+        "overall_auc": 0.6353237484352519,
+        "within_stock_mean": 0.5,
+        "within_stock_median": 0.5,
+        "within_stock_row_weighted": 0.5
+      }
+    },
+    "xgboost_gain_by_stock": {
+      "random_forest": {
+        "mean_gain": 0.0006569560278769964,
+        "ci_lo": -0.0031563411488357757,
+        "ci_hi": 0.004778270838553624,
+        "share_stocks_xgboost_better": 0.5121951219512195
+      },
+      "logistic_regression": {
+        "mean_gain": 0.0063912074853641,
+        "ci_lo": -0.0016536775624355399,
+        "ci_hi": 0.015457317531234001,
+        "share_stocks_xgboost_better": 0.5772357723577236
+      },
+      "har_rv": {
+        "mean_gain": 0.04107531556467304,
+        "ci_lo": 0.030503165666174677,
+        "ci_hi": 0.052398678689514575,
+        "share_stocks_xgboost_better": 0.7723577235772358
+      },
+      "naive": {
+        "mean_gain": 0.015153632568937344,
+        "ci_lo": 0.0033477945945628415,
+        "ci_hi": 0.028003074891838547,
+        "share_stocks_xgboost_better": 0.6016260162601627
+      }
+    }
+  }
+}
