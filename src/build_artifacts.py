@@ -27,12 +27,11 @@ import pandas as pd
 import shap
 import sklearn
 import xgboost as xgb
-from lime.lime_tabular import LimeTabularExplainer
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.artifacts import (  # noqa: E402
-    ART, BACKGROUND_FILE, LIME_FILE, METADATA_FILE, MODEL_FILE, ROOT, SAMPLE_FILE,
-    SCHEMA_FILE, build_shap_explainer, load_all,
+    ART, BACKGROUND_FILE, LIME_DATA_FILE, LIME_FILE, METADATA_FILE, MODEL_FILE, ROOT,
+    SAMPLE_FILE, SCHEMA_FILE, build_lime_explainer, build_shap_explainer, load_all,
 )
 
 PROC, EXP = ROOT / "data" / "processed", ROOT / "experiments"
@@ -96,11 +95,11 @@ def main():
     background.to_parquet(ART / BACKGROUND_FILE, index=False)
 
     # 2. LIME explainer, fitted on the training rows
-    lime_explainer = LimeTabularExplainer(
-        train[feats].to_numpy(), feature_names=feats, class_names=["calm", "high"],
-        mode="classification", discretize_continuous=True, random_state=LIME_SEED)
+    lime_explainer = build_lime_explainer(train, feats, seed=LIME_SEED)
     with open(ART / LIME_FILE, "wb") as fh:
         dill.dump(lime_explainer, fh)
+    # the same training rows, so the explainer can be rebuilt on any Python version
+    train[feats].to_parquet(ART / LIME_DATA_FILE, index=False)
 
     # 3. Feature schema for input validation and pre-filling
     p1, p99, med = train[feats].quantile(0.01), train[feats].quantile(0.99), train[feats].median()
@@ -148,7 +147,8 @@ def main():
                  "model_output": "probability", "background_rows": BACKGROUND_ROWS,
                  "background_seed": BACKGROUND_SEED},
         "lime": {"mode": "classification", "discretize_continuous": True, "num_samples": LIME_SAMPLES,
-                 "num_features": len(feats), "default_seed": LIME_SEED},
+                 "num_features": len(feats), "default_seed": LIME_SEED,
+                 "training_data_file": LIME_DATA_FILE},
         "test_metrics": {k: rep[k] for k in ("roc_auc", "pr_auc", "brier", "base_rate")},
         "git_commit": git_commit(),
         "versions": {"python": platform.python_version(),
@@ -172,7 +172,7 @@ def main():
         num_features=len(feats), num_samples=500)
     assert len(exp.as_map()[1]) == len(feats)
     print("artifacts written and verified:")
-    for f in (MODEL_FILE, BACKGROUND_FILE, LIME_FILE, SCHEMA_FILE, SAMPLE_FILE, METADATA_FILE):
+    for f in (MODEL_FILE, BACKGROUND_FILE, LIME_FILE, LIME_DATA_FILE, SCHEMA_FILE, SAMPLE_FILE, METADATA_FILE):
         print(f"  {f:<26}{(ART / f).stat().st_size / 1024:>9.1f} KB")
     print(f"test PR-AUC from the loaded model: {pr:.4f} | SHAP baseline: {bundle['shap_baseline']:.4f}")
 

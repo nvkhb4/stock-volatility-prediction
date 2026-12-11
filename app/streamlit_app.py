@@ -262,4 +262,4 @@ st.markdown(
 - **Unusual inputs.** Values far outside the training range get a warning; the model is then extrapolating.
 """)
 st.caption(f"Model: {meta['model']} | artifacts built {meta['created_utc'][:10]} | "
-           f"data hash {meta['data']['modelling_features_sha256'][:10]}")
+           f"data hash {meta['data']['modelling_features_sha256'][:10]} | LIME: {bundle['lime_source']}")

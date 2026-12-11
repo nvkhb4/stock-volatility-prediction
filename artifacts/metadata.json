@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-11T09:26:25+00:00",
+  "created_utc": "2026-12-11T13:36:46+00:00",
   "model": "xgboost",
   "model_file": "xgboost.json",
   "model_params": {
@@ -37,7 +37,8 @@
     "discretize_continuous": true,
     "num_samples": 5000,
     "num_features": 19,
-    "default_seed": 0
+    "default_seed": 0,
+    "training_data_file": "lime_training_data.parquet"
   },
   "test_metrics": {
     "roc_auc": 0.7471656813707621,
@@ -45,7 +46,7 @@
     "brier": 0.19924455609118413,
     "base_rate": 0.40373447690520864
   },
-  "git_commit": "1d0d776cd5e0891490b4c9a826d7a27831d2438a",
+  "git_commit": "c0fda30037f3f6a3c1ca7b7c20ea8da4774c4dc3",
   "versions": {
     "python": "3.13.12",
     "xgboost": "3.4.1",
