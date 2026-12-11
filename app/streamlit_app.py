@@ -5,6 +5,7 @@ and explains the prediction with SHAP and LIME. It only LOADS saved artifacts; i
 
 Run from the repo root:   streamlit run app/streamlit_app.py
 """
+import hashlib
 import math
 import sys
 from pathlib import Path
@@ -27,8 +28,22 @@ UP, DOWN = "#c2410c", "#1d4ed8"      # bar colours; direction is also clear from
 
 
 # --------------------------------------------------------------------------- loading
+def code_version() -> str:
+    """Changes whenever the loading code or the artifacts change.
+
+    Used as the cache key below, so after a redeploy the app never keeps serving an old
+    model or explainer from the cache (Streamlit keys the cache on the function's own
+    source only, not on the modules and files it uses).
+    """
+    h = hashlib.sha256()
+    for p in (ROOT / "src" / "artifacts.py", ROOT / "src" / "explain.py",
+              ROOT / "artifacts" / "metadata.json", ROOT / "artifacts" / "feature_schema.json"):
+        h.update(p.read_bytes())
+    return h.hexdigest()[:16]
+
+
 @st.cache_resource(show_spinner="Loading the model and explainers...")
-def get_bundle():
+def get_bundle(version: str):
     return load_all()
 
 
@@ -37,7 +52,7 @@ def get_samples():
     return load_samples()
 
 
-bundle, samples = get_bundle(), get_samples()
+bundle, samples = get_bundle(code_version()), get_samples()
 schema, meta = bundle["schema"], bundle["metadata"]
 FEATS, INFO = schema["feature_order"], schema["features"]
 

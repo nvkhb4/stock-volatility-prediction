@@ -12,8 +12,14 @@ LIME.
 - **Unit of prediction:** one stock, on one date.
 - **Target:** forward 21-trading-day realised volatility, binarised at the
   training set's 67th percentile (label threshold ≈ 0.0281).
-- **Chosen model:** HAR-RV (logistic regression and XGBoost were also trained
-  and compared; see `experiments/final_choice.json`).
+- **Deployed model:** XGBoost, the black-box model the app serves and explains.
+  It was compared with logistic regression and random forest (the candidates)
+  and with two benchmarks, a naive persistence rule and HAR-RV (a 3-input
+  logistic regression). On validation PR-AUC all five models fall within about
+  0.03 of each other (XGBoost and random forest are tied, and HAR-RV is
+  marginally higher), so the black-box gain is small. XGBoost is deployed
+  because the project requires a black-box model; see
+  `experiments/model_results.json` and the trade-off discussion in the report.
 - **Data:** PSX daily prices (2016–2026) from the
   [shessols/psx-market-data-platform](https://github.com/shessols/psx-market-data-platform)
   dataset, cross-checked against Yahoo Finance, plus USD/PKR and Brent crude
@@ -32,7 +38,8 @@ app/streamlit_app.py     Streamlit app (loads artifacts, predicts, explains)
 src/                      App-facing library code (artifact loading, explain logic)
 notebooks/                Data collection, cleaning, modelling, explanation notebooks
 artifacts/                Saved model, explainers, schema, sample rows, metadata
-experiments/              Model comparison results and the final model choice
+experiments/              Model comparison results and tuning trials
+tests/                    Tests for data, validation, artifacts, explanations and the app
 data/                     Interim/processed features (raw prices excluded)
 PLAN.md                   Full project plan and data-source rationale
 ```
@@ -46,8 +53,11 @@ pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 
-Requires Python 3.13 (artifacts, in particular `artifacts/lime_explainer.dill`,
-were built and pickled with this version — see comments in `requirements.txt`).
+Built and tested on Python 3.13 (see comments in `requirements.txt`). The saved
+LIME explainer (`artifacts/lime_explainer.dill`) is a pickle and can fail on
+another Python version. If it does, the app rebuilds the same explainer from
+`artifacts/lime_training_data.parquet`; the footer of the app says which one
+was used.
 
 The app only loads pre-built artifacts from `artifacts/`; it does not train
 anything. To rebuild those artifacts from the frozen modelling data and
@@ -57,9 +67,22 @@ trained model:
 python src/build_artifacts.py
 ```
 
+## Running the tests
+
+```bash
+pip install pytest
+python -m pytest
+```
+
+The tests check the target and split logic, input validation, that the saved
+artifacts load and are not stale, SHAP reconstruction on the probability scale,
+LIME repeatability, and that the app runs end to end.
+
 ## Model details
 
 See `artifacts/metadata.json` for exact versions, feature-data hashes, the
 decision cutoff, and test metrics (ROC-AUC ≈ 0.75, PR-AUC ≈ 0.69 for the
-XGBoost artifact used in SHAP/LIME; see `experiments/final_choice.json` for
-the cross-model comparison that led to the final HAR-RV choice).
+deployed XGBoost model, against a test base rate of about 40% high). All
+trained models, the benchmarks and their validation and test results are in
+`experiments/model_results.json`; the tuning trials are the `*_trials.csv`
+files in `experiments/`.
