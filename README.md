@@ -38,7 +38,8 @@ app/streamlit_app.py     Streamlit app (loads artifacts, predicts, explains)
 src/                      App-facing library code (artifact loading, explain logic)
 notebooks/                Data collection, cleaning, modelling, explanation notebooks
 artifacts/                Saved model, explainers, schema, sample rows, metadata
-experiments/              Model comparison results and tuning trials
+experiments/              Model comparison, tuning trials, trade-off analysis,
+                          explanation evaluation (30 test rows, LIME seed check)
 tests/                    Tests for data, validation, artifacts, explanations and the app
 data/                     Interim/processed features (raw prices excluded)
 PLAN.md                   Full project plan and data-source rationale
@@ -86,3 +87,9 @@ deployed XGBoost model, against a test base rate of about 40% high). All
 trained models, the benchmarks and their validation and test results are in
 `experiments/model_results.json`; the tuning trials are the `*_trials.csv`
 files in `experiments/`.
+
+The black-box vs. interpretable trade-off and within-stock AUC are in
+`experiments/tradeoff_results.json` (`python src/tradeoff_analysis.py`). The SHAP/LIME
+evaluation on 30 random test rows, the three case studies and the 5-seed LIME stability
+check are in `experiments/explanation_eval.csv`, `explanation_seed_check.csv` and
+`explanation_eval.json` (`python src/explanation_eval.py`).
